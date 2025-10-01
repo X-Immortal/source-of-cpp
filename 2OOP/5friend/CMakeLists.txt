@@ -1,0 +1,3 @@
+add_executable(1FriendFunction 1FriendFunction.cpp)
+add_executable(2FriendClass 2FriendClass.cpp)
+add_executable(3FriendMember 3FriendMember.cpp)

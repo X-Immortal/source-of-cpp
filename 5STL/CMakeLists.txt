@@ -1,0 +1,3 @@
+add_subdirectory(1container)
+add_subdirectory(2FunctionObject)
+add_subdirectory(3algorithm)

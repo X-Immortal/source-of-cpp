@@ -1,0 +1,7 @@
+add_subdirectory(2ConstructorAndDestructor)
+add_subdirectory(3static)
+add_subdirectory(4const)
+add_subdirectory(5friend)
+add_subdirectory(6operator)
+add_subdirectory(7inherit)
+add_subdirectory(8polymorphism)

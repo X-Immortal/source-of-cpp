@@ -1,0 +1,5 @@
+add_subdirectory(1string)
+add_executable(2vectordemo 2vectordemo.cpp)
+add_executable(3listdemo 3listdemo.cpp)
+add_executable(4setdemo 4setdemo.cpp)
+add_executable(5mapdemo 5mapdemo.cpp)

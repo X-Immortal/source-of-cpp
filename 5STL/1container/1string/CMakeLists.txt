@@ -1,0 +1,8 @@
+add_executable(1stringconstructor 1stringconstructor.cpp)
+add_executable(2assignment 2assignment.cpp)
+add_executable(3concatenation 3concatenation.cpp)
+add_executable(4FindAndReplace 4FindAndReplace.cpp)
+add_executable(5compare 5compare.cpp)
+add_executable(6visit 6visit.cpp)
+add_executable(7InsertAndErase 7InsertAndErase.cpp)
+add_executable(8substr 8substr.cpp)

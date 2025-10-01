@@ -1,0 +1,6 @@
+add_executable(1traversal 1traversal.cpp)
+add_executable(2search 2search.cpp)
+add_executable(3sort 3sort.cpp)
+add_executable(4CopyAndReplace 4CopyAndReplace.cpp)
+add_executable(5numeric 5numeric.cpp)
+add_executable(6set 6set.cpp)

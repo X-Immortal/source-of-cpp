@@ -1,0 +1,5 @@
+add_executable(1demo 1demo.cpp)
+add_executable(2inherit 2inherit.cpp)
+add_executable(3FunctionImplement 3FunctionImplement.cpp)
+add_executable(4friend 4friend.cpp)
+add_executable(5MyArray 5MyArray.cpp)

@@ -1,0 +1,2 @@
+add_subdirectory(1function)
+add_subdirectory(2class)

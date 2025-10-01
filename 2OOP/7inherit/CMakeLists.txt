@@ -1,0 +1,2 @@
+add_executable(1inherit 1inherit.cpp)
+add_executable(2DiamondInherit 2DiamondInherit.cpp)

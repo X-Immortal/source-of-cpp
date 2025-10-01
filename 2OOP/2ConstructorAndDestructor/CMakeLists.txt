@@ -1,0 +1,2 @@
+add_executable(1constructor 1constructor.cpp)
+add_executable(2InitializingList 2InitializingList.cpp)

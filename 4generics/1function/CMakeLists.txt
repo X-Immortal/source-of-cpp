@@ -1,0 +1,4 @@
+add_executable(1swap 1swap.cpp)
+add_executable(2sort 2sort.cpp)
+add_executable(3TemplateAndNormalFunction 3TemplateAndNormalFunction.cpp)
+add_executable(4SpecialTemplate 4SpecialTemplate.cpp)

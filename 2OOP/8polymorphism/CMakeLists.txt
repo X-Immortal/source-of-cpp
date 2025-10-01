@@ -1,0 +1,4 @@
+add_executable(1static 1static.cpp)
+add_executable(2dynamic 2dynamic.cpp)
+add_executable(3PureVirtualFunctionAndAbstractClass 3PureVirtualFunctionAndAbstractClass.cpp)
+add_executable(4VirtualDestructor 4VirtualDestructor.cpp)

@@ -1,0 +1,6 @@
+add_executable(1plus 1plus.cpp)
+add_executable(2LeftShift 2LeftShift.cpp)
+add_executable(3increment 3increment.cpp)
+add_executable(4assignment 4assignment.cpp)
+add_executable(5relation 5relation.cpp)
+add_executable(6invoke 6invoke.cpp)
